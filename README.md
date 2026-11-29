@@ -22,7 +22,7 @@ Building The Confidence Code
 [![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?logo=hashnode&logoColor=white)](https://jahnviwritesaboutai.hashnode.dev/)
 
 ## 💰 Your support encourages me to do more
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=plastic&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/https://www.buymeacoffee.com/jahnvis07)
+[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=plastic&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/jahnvis07)
 [![Sponsor me](https://img.shields.io/badge/Sponsor-GitHub-pink?logo=github)](https://github.com/sponsors/jahnvisikligar)
 
 #### ✍️ Random Dev Quote
