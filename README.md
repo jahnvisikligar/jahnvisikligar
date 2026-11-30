@@ -23,7 +23,8 @@ Building The Confidence Code
 
 ## 💰 Your support encourages me to do more
 [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=plastic&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/jahnvis07)
-[![Sponsor me](https://img.shields.io/badge/Sponsor-GitHub-pink?logo=github)](https://github.com/sponsors/jahnvisikligar)
+[![Sponsor me](https://img.shields.io/badge/Sponsor-GitHub-pink?logo=github)](https://github.com/sponsors/jahnvisikligar) 
+[![Support via Stripe](https://img.shields.io/badge/Support%20via-Stripe-635BFF?style=plastic&logo=stripe&logoColor=white)](https://buy.stripe.com/cNifZh5Zbb5Tb3zee37kc00)
 
 #### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
